@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Prompt } from "next/font/google";
 import "./globals.css";
+import 'boxicons/css/boxicons.min.css'
 
+const promptFont = Prompt
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
